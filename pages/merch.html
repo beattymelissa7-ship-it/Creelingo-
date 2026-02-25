@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Creelingo Merch — Lifestyle apparel and identity statements blending Cree culture with clean, premium design. Featuring the Creelingo Golf collection.">
+  <title>Merch — Creelingo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <style>
+    .merch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+
+    .merch-item {
+      background-color: var(--color-cream);
+      border: 1px solid var(--color-sand);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .merch-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(61, 46, 31, 0.08);
+    }
+
+    .merch-item-image {
+      aspect-ratio: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: var(--space-md);
+      font-family: var(--font-accent);
+      font-style: italic;
+    }
+
+    .merch-item-image--navy {
+      background-color: var(--color-navy);
+      color: var(--color-gold);
+    }
+
+    .merch-item-image--earth {
+      background-color: var(--color-sand);
+      color: var(--color-earth-dark);
+    }
+
+    .merch-item-image--warm {
+      background-color: var(--color-warm-white);
+      color: var(--color-earth);
+    }
+
+    .merch-item-details {
+      padding: var(--space-sm) var(--space-md) var(--space-md);
+    }
+
+    .merch-item-details h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .merch-item-details p {
+      font-size: 0.9rem;
+      color: var(--color-earth);
+    }
+
+    .collection-header {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      margin-bottom: var(--space-sm);
+    }
+
+    .collection-header .divider {
+      flex-grow: 1;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">CREE<span>LINGO</span></a>
+      <nav>
+        <ul class="main-nav" id="mainNav">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="podcast.html">Podcast</a></li>
+          <li><a href="merch.html" class="active">Merch</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="hero" style="min-height: 50vh;">
+    <div class="hero-content">
+      <h1 class="fade-in-up">Merch</h1>
+      <p class="tagline fade-in-up fade-in-up--delay-1">Wear the identity. Live the language.</p>
+    </div>
+  </section>
+
+  <!-- ===== INTRO ===== -->
+  <section class="section section--warm">
+    <div class="container text-center">
+      <h2 class="reveal">More Than Merch</h2>
+      <div class="divider divider--center reveal"></div>
+      <p class="reveal" style="margin-left: auto; margin-right: auto;">
+        Creelingo merch isn&rsquo;t just apparel &mdash; it&rsquo;s identity made visible. Each piece
+        blends Cree language, culture, and lifestyle into clean, premium design. Representation
+        that looks good in every setting. Statements that start conversations.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== GOLF COLLECTION ===== -->
+  <section class="section section--navy">
+    <div class="container">
+      <div class="merch-feature">
+        <div>
+          <h2 class="reveal">Creelingo Golf</h2>
+          <p class="accent-text reveal" style="color: var(--color-gold-soft); margin-bottom: var(--space-sm);">Respect the Land. Respect the Game.</p>
+          <div class="divider reveal" style="background-color: var(--color-gold);"></div>
+          <p class="reveal">
+            Premium golf apparel that brings Cree identity to the course. Navy and gold.
+            Clean lines. The kind of quality that speaks for itself.
+          </p>
+          <p class="reveal">
+            Golf has always been about respect &mdash; for the course, for the game, for the people
+            you&rsquo;re playing with. We just added another layer: respect for the land that was
+            here first.
+          </p>
+        </div>
+        <div class="merch-image reveal">
+          <p>[ Creelingo Golf Polo ]<br><br>Navy &amp; Gold<br>Premium Collection<br><br><em>Respect the Land.<br>Respect the Game.</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KAPEE MULLIGAN ===== -->
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="reveal"><span class="cree-word">Kapee Mulligan</span></h2>
+      <div class="divider divider--center reveal"></div>
+      <p class="reveal" style="margin-left: auto; margin-right: auto;">
+        Because everyone deserves another shot. <span class="cree-word">Kapee</span> meets the mulligan &mdash;
+        Cree language and golf culture, together the way they should be. It&rsquo;s clever. It&rsquo;s fun.
+        And it looks incredible on a polo.
+      </p>
+    </div>
+    <div class="container">
+      <div class="merch-grid">
+        <div class="merch-item reveal">
+          <div class="merch-item-image merch-item-image--navy">
+            <p>[ Kapee Mulligan Polo ]<br>Back Design<br><br><em>Gold Script on Navy</em></p>
+          </div>
+          <div class="merch-item-details">
+            <h3>Kapee Mulligan Polo</h3>
+            <p>Premium golf polo with gold script detailing</p>
+          </div>
+        </div>
+        <div class="merch-item reveal">
+          <div class="merch-item-image merch-item-image--navy">
+            <p>[ Creelingo Golf Polo ]<br>Front Chest Logo<br><br><em>Gold Embroidery</em></p>
+          </div>
+          <div class="merch-item-details">
+            <h3>Creelingo Script Polo</h3>
+            <p>Classic polo with Creelingo script in gold</p>
+          </div>
+        </div>
+        <div class="merch-item reveal">
+          <div class="merch-item-image merch-item-image--earth">
+            <p>[ Coming Soon ]<br><br><em>More pieces dropping soon.</em></p>
+          </div>
+          <div class="merch-item-details">
+            <h3>More Coming</h3>
+            <p>New lifestyle pieces on the way</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIFESTYLE DIRECTION ===== -->
+  <section class="section section--warm">
+    <div class="container text-center">
+      <h2 class="reveal">The Direction</h2>
+      <div class="divider divider--center reveal"></div>
+      <p class="reveal" style="margin-left: auto; margin-right: auto;">
+        Creelingo merch is growing into a full lifestyle line &mdash; pieces that blend Cree language,
+        identity statements, and everyday wearability. Golf is just the beginning. Think: slogans
+        that make people ask questions. Cree words that start conversations. Clean design that
+        belongs everywhere from the course to the city.
+      </p>
+      <p class="reveal" style="margin-left: auto; margin-right: auto;">
+        Not loud. Not flashy. Just quality pieces that carry meaning.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== NOTIFY ===== -->
+  <section class="section section--earth">
+    <div class="container text-center">
+      <h2 class="reveal">Stay in the Loop</h2>
+      <div class="divider divider--center reveal"></div>
+      <p class="reveal" style="margin-left: auto; margin-right: auto;">
+        New drops, restocks, and collection announcements. Be the first to know.
+      </p>
+      <div class="btn-group reveal">
+        <a href="contact.html" class="btn btn--primary">Get Notified</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="../index.html" class="site-logo">CREE<span>LINGO</span></a>
+          <p>
+            A Cree-rooted podcast and lifestyle brand exploring identity, language,
+            and what it means to live well. Created by Melissa Beatty. Saskatchewan, Canada.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="podcast.html">Podcast</a></li>
+            <li><a href="merch.html">Merch</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Listen & Follow</h4>
+          <ul>
+            <li><a href="https://open.spotify.com" target="_blank" rel="noopener">Spotify</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://tiktok.com/@creelingo" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Creelingo Inc. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://open.spotify.com" target="_blank" rel="noopener">Spotify</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://tiktok.com/@creelingo" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const mainNav = document.getElementById('mainNav');
+    navToggle.addEventListener('click', () => mainNav.classList.toggle('is-open'));
+
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
